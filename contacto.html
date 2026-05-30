@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Robert Kiyosaki</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-form {
+            max-width: 600px;
+            margin: 2rem auto;
+            background: rgba(245, 158, 11, 0.05);
+            border: 1px solid rgba(245, 158, 11, 0.2);
+            padding: 2rem;
+            border-radius: 0.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            color: #f59e0b;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.75rem;
+            background: #111;
+            border: 1px solid rgba(245, 158, 11, 0.2);
+            color: #fff;
+            border-radius: 0.3rem;
+            font-family: inherit;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #f59e0b;
+            background: #1a1a1a;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .btn-submit {
+            width: 100%;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .info-item {
+            text-align: center;
+            background: rgba(245, 158, 11, 0.05);
+            border: 1px solid rgba(245, 158, 11, 0.2);
+            padding: 2rem;
+            border-radius: 0.5rem;
+        }
+
+        .info-item h3 {
+            color: #f59e0b;
+            margin-bottom: 1rem;
+        }
+
+        .info-item p {
+            color: #9ca3af;
+        }
+
+        .info-item a {
+            color: #f59e0b;
+            text-decoration: none;
+        }
+
+        .info-item a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">RK</a>
+            <nav class="nav-menu">
+                <a href="index.html">Inicio</a>
+                <a href="sobre-mi.html">Sobre Mí</a>
+                <a href="libros.html">Libros</a>
+                <a href="conferencias.html">Conferencias</a>
+                <a href="blog.html">Blog</a>
+                <a href="contacto.html" class="active">Contacto</a>
+                <a href="contacto-en.html" class="lang-toggle">EN</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </header>
+
+    <section class="section">
+        <h2>Contacto</h2>
+
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">Enviar Mensaje</button>
+        </form>
+
+        <div class="contact-info">
+            <div class="info-item">
+                <h3>Email</h3>
+                <p><a href="mailto:info@robertkiyosaki.com">info@robertkiyosaki.com</a></p>
+            </div>
+
+            <div class="info-item">
+                <h3>Redes Sociales</h3>
+                <p>
+                    <a href="https://twitter.com/robertkiyosaki" target="_blank">Twitter</a> •
+                    <a href="https://www.youtube.com/user/richdad" target="_blank">YouTube</a>
+                </p>
+            </div>
+
+            <div class="info-item">
+                <h3>Ubicación</h3>
+                <p>Disponible globalmente para conferencias y eventos</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="sobre-mi.html">Sobre Mí</a></li>
+                    <li><a href="libros.html">Libros</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Recursos</h3>
+                <ul>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="conferencias.html">Conferencias</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Sígueme</h3>
+                <ul>
+                    <li><a href="https://twitter.com/robertkiyosaki" target="_blank">Twitter</a></li>
+                    <li><a href="https://www.youtube.com/user/richdad" target="_blank">YouTube</a></li>
+                    <li><a href="https://www.linkedin.com/in/robertkiyosaki" target="_blank">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Robert Kiyosaki. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
